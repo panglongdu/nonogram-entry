@@ -9,6 +9,8 @@ search that branches on the most constrained line's placements. All work is
 counted in line solves, never the wall clock, so two runs write the same
 bytes.
 
-Practice set: 600,000–700,000 of 1,000,000 (the six smaller instances solved;
-the 60–70 ones are usually out of reach in the 60-second wall), against the
-house baseline line-guess 1.0.0 at 200,000.
+Practice set: 600,000 of 1,000,000 (the six smaller instances solved; the
+60–70 ones are usually out of reach in the 60-second wall). Four fresh sets
+drawn with the kit's own generator scored 400,000–700,000 (typically
+600,000). House baseline line-guess 1.0.0 scores 200,000 on the practice
+set.
